@@ -76,3 +76,135 @@
     height: 110px;
   }
 }
+
+/* Common button style */
+.btn {
+  margin: 4px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* Delete button */
+.deleteBtn {
+  composes: btn;
+  background: #e74c3c;
+  color: white;
+}
+
+.deleteBtn:hover {
+  background: #c0392b;
+}
+
+/* Edit button */
+.editBtn {
+  composes: btn;
+  background: #3498db;
+  color: white;
+}
+
+.editBtn:hover {
+  background: #217dbb;
+}
+
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.modalContent h3 {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.modalContent input[type="text"],
+.modalContent input[type="email"],
+.modalContent input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.modalContent input:focus {
+  border-color: #007bff;
+}
+
+.modalContent img {
+  margin-top: 10px;
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.modalContent .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.modalContent button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.modalContent button:first-of-type {
+  background: #007bff;
+  color: white;
+}
+
+.modalContent button:first-of-type:hover {
+  background: #0056b3;
+}
+
+.modalContent button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
+
+.modalContent button:last-of-type:hover {
+  background: #a71d2a;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  align-items: center;
+}

@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# School Management App
 
-## Getting Started
+A web application to manage school data with **CRUD functionality**, **AI-powered auto-generated descriptions**, and **image uploads using Cloudinary**. Built using **Next.js**, **MySQL**, and **Groq API**.
 
-First, run the development server:
+---
+
+## Features
+
+- **CRUD Workflow**:
+  - Add, edit, view, and delete schools.
+- **AI-Powered Feature**:
+  - Auto-generate school descriptions using **Groq API**.
+- **Image Uploads**:
+  - Store school images using **Cloudinary**.
+- Simple and interactive web interface with **Next.js**.
+
+---
+
+## Tech Stack
+
+- **Frontend & Backend:** Next.js (React + Node.js)  
+- **Database:** MySQL  
+- **AI Integration:** Groq API  
+- **Image Storage:** Cloudinary  
+
+---
+
+## Installation
+
+1. **Clone the repository**
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/yourusername/School-Management-App.git
+cd School-Management-App
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Install dependencies
+```
+npm install
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+## Setup environment variables
+```
+Copy .env.example to .env:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+copy .env.example .env   # Windows
+cp .env.example .env     # Linux / Mac
+```
 
-## Learn More
+Open .env and configure your credentials:
+```
+# Database Configuration
+DB_HOST=your_db_host
+DB_USER=your_db_user
+DB_PASSWORD=your_db_password
+DB_NAME=your_db_name
+DB_PORT=your_db_port
 
-To learn more about Next.js, take a look at the following resources:
+# Cloudinary Configuration
+CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Groq API Key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+GROQ_API_KEY=your_groq_api_key_here
+```
 
-## Deploy on Vercel
+Important: Do not commit your .env file to GitHub. Keep .env.example for reference.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Run the development server
+```
+npm run dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+
+## Open in browser
+
+Go to http://localhost:3000
+ to use the School Management App.
+
+## Usage
+
+Add School: Fill the form, upload an image, and optionally auto-generate the description.
+
+Edit School: Update school information or replace the image.
+
+Delete School: Remove schools easily.
+
+View Schools: Browse all schools with images and details.
